@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Recognition</title>
+</head>
+<body style="font-family: sans-serif; text-align:center; margin-top:50px;">
+    <h2>Upload an Image to Detect Emotion</h2>
+    <form action="/analyze" method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" accept="image/*" required><br><br>
+        <button type="submit">Analyze Emotion</button>
+    </form>
+</body>
+</html>
